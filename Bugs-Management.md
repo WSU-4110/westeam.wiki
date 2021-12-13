@@ -6,5 +6,4 @@
 
 3. SteamID input validates by checking in the length is equal to 17, not to see if an actual output is retrieved by the Steam API. This means an invalid string with length equal to 17 would not be caught.
 
-4. 
 
