@@ -1,3 +1,10 @@
+# Overview
+With our development process we made sure that we resolves all code breaking bugs before we merge to main. We also made sure that all commits are accepted by the team leader before merging.
+
+* First we Pull and merge Main to our branch
+* Make any changes to code and test if they work
+* Create a pull request to be reviewed by at least the team leader and one other member before merge is done
+
 # Final Bugs 
 
 1. If the accounts associated with entered SteamIDs do not have any common games or an account is private, page will load infinitely without an error message.
