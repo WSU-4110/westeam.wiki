@@ -7,9 +7,9 @@ With our development process we made sure that we resolves all code breaking bug
 
 # Final Bugs 
 
-1. If the accounts associated with entered SteamIDs do not have any common games or an account is private, page will load infinitely without an error message.
+1. [If the accounts associated with entered SteamIDs do not have any common games or an account is private, page will load infinitely without an error message.](https://github.com/WSU-4110/westeam/issues/38)
 
-2. Steam API likes to randomly crash or return values sometimes, nothing that we can do to fix (to our knowledge).
+2. [Steam API likes to randomly crash or return values sometimes, nothing that we can do to fix (to our knowledge).](https://github.com/WSU-4110/westeam/issues/39)
 
 3. [SteamID input validates by checking in the length is equal to 17, not to see if an actual output is retrieved by the Steam API. This means an invalid string with length equal to 17 would not be caught.](https://github.com/WSU-4110/westeam/issues/40)
 
